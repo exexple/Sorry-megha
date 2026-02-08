@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Page 1: Greeting -->
+    <div class="page active" id="page1">
+        <div class="decoration top-left">🌸</div>
+        <div class="decoration top-right">🌸</div>
+        <div class="decoration bottom-left">💕</div>
+        <div class="decoration bottom-right">💕</div>
+        
+        <h1>Hey Baby...</h1>
+        <p class="message">
+            ik you're kinda upset for what i did and yeah you have every right to be. 
+            i just wanna say sorry, i just wanna make you smile so i made this for you.
+        </p>
+        <button class="btn" onclick="goToPage(2)">Next →</button>
+    </div>
+
+    <!-- Page 2: Audio -->
+    <div class="page" id="page2">
+        <div class="decoration top-left">🎵</div>
+        <div class="decoration top-right">🎵</div>
+        <div class="decoration bottom-left">🎶</div>
+        <div class="decoration bottom-right">🎶</div>
+        
+        <div class="audio-container">
+            <p class="audio-caption">please listen to this baby 💗</p>
+            <div class="audio-player">
+                <button class="play-btn" id="playBtn" onclick="togglePlay()">
+                    <div class="play-icon"></div>
+                    <div class="pause-icon"></div>
+                </button>
+                <div class="progress-container">
+                    <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+                    <div class="progress-bar" id="progressBar" onclick="seekAudio(event)">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </div>
+            <audio id="audioPlayer" src="your-audio-file.mp3"></audio>
+            <p style="margin-top: 20px; text-align: center; font-size: 14px; color: var(--text-color); opacity: 0.7;">
+            </p>
+        </div>
+        <button class="btn" onclick="goToPage(3)">Next →</button>
+    </div>
+
+    <!-- Page 3: Long message -->
+    <div class="page" id="page3">
+        <div class="decoration top-left">✨</div>
+        <div class="decoration top-right">✨</div>
+        <div class="decoration bottom-left">💝</div>
+        <div class="decoration bottom-right">💝</div>
+        
+        <p class="message large">
+            hey babyy, i know tumi hurt hoisa aji and tar reason moi asilu. moi buji pabo lagisil tumk, 
+            moi buji pabo lagisil tumr mon r kotha, moi buji pabo lagisil tumi ki kobo bisarisila bas mur 
+            goru dimaag tu e buji napal. theekei kua tumi baby, goru e hoi moi akebare. I'm extremely sorry 
+            for all that baby but moi tumk akebare hurt koribo bisara nasilu naa ketiyaba bisarim jaan. 
+            please muk maaf kori diya. and i promise baby je kali r pora moi tumr mote sob korim and tumr 
+            mote diet maintain korim, calorie deficit korim and walk t jam. moi bhal hom aru, anekua manuh 
+            hom jak loi tumi proud kora. i loveeee youuu sooo muchhhh babyyyy, bohut bohut bohuteeee 
+            besiiiiiii. ❤️❤️❤️
+        </p>
+        <p class="small-message">atiya muk maaf koriba ne? 🥺</p>
+        <div class="btn-container">
+            <button class="btn yes" onclick="goToPage(5)">yesss ✨</button>
+            <button class="btn no" onclick="goToPage(4)">noooo</button>
+        </div>
+    </div>
+
+    <!-- Page 4: No response -->
+    <div class="page" id="page4">
+        <div class="decoration top-left">🥺</div>
+        <div class="decoration top-right">🥺</div>
+        <div class="decoration bottom-left">💔</div>
+        <div class="decoration bottom-right">💔</div>
+        
+        <div class="image-container">
+            <img src="sad-image-placeholder.jpg" alt="Please forgive me" id="sadImage">
+            <p style="margin-top: 10px; text-align: center; font-size: 12px; color: var(--text-color); opacity: 0.7;">
+            </p>
+        </div>
+        <p class="image-caption">sachme maaf nhi kroge? firse ek baar sochi 🥺</p>
+        <button class="btn" onclick="goToPage(3)">Try Again</button>
+    </div>
+
+    <!-- Page 5: Yes response (Celebration) -->
+    <div class="page" id="page5">
+        <div class="decoration top-left">🎉</div>
+        <div class="decoration top-right">🎉</div>
+        <div class="decoration bottom-left">🎊</div>
+        <div class="decoration bottom-right">🎊</div>
+        
+        <div class="image-container celebration">
+            <img src="happy-image-placeholder.jpg" alt="Thank you!" id="happyImage">
+            <p style="margin-top: 10px; text-align: center; font-size: 12px; color: var(--text-color); opacity: 0.7;"
+            </p>
+        </div>
+        <p class="image-caption">yayayayyyyayayayayayyyyy<br>janisilu e je tumi muk maaf koriba 💕✨</p>
+    </div>
+
+    <div class="hearts" id="hearts"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
